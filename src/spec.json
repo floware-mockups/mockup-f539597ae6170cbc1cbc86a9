@@ -1,0 +1,704 @@
+{
+  "title": "Controllo degli atti",
+  "description": "Seleziona un campione, registra i controlli e prepara verbali e direttive con criticità e rimedi.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "quadro-controlli",
+      "title": "Quadro controlli",
+      "description": "Atti da verificare, criticità rilevate e scadenze vicine.",
+      "metrics": [
+        {
+          "label": "Atti da controllare",
+          "value": "8"
+        },
+        {
+          "label": "Controlli in corso",
+          "value": "6"
+        },
+        {
+          "label": "Criticità aperte",
+          "value": "3"
+        },
+        {
+          "label": "Verbali da chiudere",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Atto",
+        "Tipo",
+        "Ufficio",
+        "Data",
+        "Stato",
+        "Criticità",
+        "Sessione",
+        "Scadenza chiarimenti"
+      ],
+      "rows": [
+        [
+          "Determinazione 14",
+          "Determinazione",
+          "Servizi sociali e scolastici",
+          "08/06/2026",
+          "Da controllare",
+          "Da verificare",
+          "1° semestre 2026",
+          "—"
+        ],
+        [
+          "Liquidazione 09",
+          "Atto di liquidazione",
+          "Lavori pubblici",
+          "09/06/2026",
+          "In verifica",
+          "Nessuna rilevata",
+          "1° semestre 2026",
+          "—"
+        ],
+        [
+          "Ordinanza 06",
+          "Ordinanza",
+          "Urbanistica ed edilizia privata",
+          "10/06/2026",
+          "In verifica",
+          "Motivazione da chiarire",
+          "1° semestre 2026",
+          "—"
+        ],
+        [
+          "Contratto 11",
+          "Contratto",
+          "Servizi sociali e scolastici",
+          "11/06/2026",
+          "Da controllare",
+          "Da verificare",
+          "1° semestre 2026",
+          "—"
+        ],
+        [
+          "Decreto 05",
+          "Decreto",
+          "Personale e organizzazione",
+          "12/06/2026",
+          "In verifica",
+          "Nessuna rilevata",
+          "1° semestre 2026",
+          "—"
+        ],
+        [
+          "Determinazione 15",
+          "Determinazione",
+          "Lavori pubblici",
+          "13/06/2026",
+          "Criticità rilevata",
+          "Riferimento al piano da integrare",
+          "1° semestre 2026",
+          "—"
+        ],
+        [
+          "Liquidazione 10",
+          "Atto di liquidazione",
+          "Urbanistica ed edilizia privata",
+          "14/06/2026",
+          "Da controllare",
+          "Da verificare",
+          "1° semestre 2026",
+          "—"
+        ],
+        [
+          "Ordinanza 07",
+          "Ordinanza",
+          "Personale e organizzazione",
+          "15/06/2026",
+          "Verbale da chiudere",
+          "Rimedio da indicare",
+          "1° semestre 2026",
+          "—"
+        ]
+      ],
+      "form": [
+        "Atto",
+        "Tipo",
+        "Ufficio",
+        "Data",
+        "Stato",
+        "Criticità",
+        "Sessione",
+        "Scadenza chiarimenti"
+      ],
+      "behavior": {
+        "v": 1,
+        "fields": [
+          {
+            "column": 4,
+            "options": [
+              "Da controllare",
+              "In verifica",
+              "Chiarimenti richiesti",
+              "Criticità rilevata",
+              "Verbale da chiudere",
+              "Conforme",
+              "Concluso"
+            ]
+          },
+          {
+            "column": 6,
+            "options": [
+              "1° semestre 2026",
+              "2° semestre 2026"
+            ]
+          },
+          {
+            "column": 7,
+            "validation": {
+              "kind": "date"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "campione-atti",
+      "title": "Campione atti",
+      "description": "Registra gli atti estratti: 5% del totale per ciascuna tipologia ordinaria e controllo integrale (100%) per gli atti PNRR.",
+      "metrics": [
+        {
+          "label": "Atti nel campione",
+          "value": "10"
+        },
+        {
+          "label": "Tipi di atto",
+          "value": "6"
+        },
+        {
+          "label": "Uffici coinvolti",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Atto",
+        "Tipo",
+        "Ufficio",
+        "Data estrazione",
+        "Percentuale di estrazione",
+        "Esito acquisizione"
+      ],
+      "rows": [
+        [
+          "Determinazione 14",
+          "Determinazione",
+          "Servizi sociali e scolastici",
+          "08/06/2026",
+          "5%",
+          "Acquisito"
+        ],
+        [
+          "Liquidazione 09",
+          "Atto di liquidazione",
+          "Lavori pubblici",
+          "08/06/2026",
+          "5%",
+          "Acquisito"
+        ],
+        [
+          "Ordinanza 06",
+          "Ordinanza",
+          "Urbanistica ed edilizia privata",
+          "09/06/2026",
+          "5%",
+          "Acquisito"
+        ],
+        [
+          "Contratto 11",
+          "Contratto",
+          "Servizi sociali e scolastici",
+          "09/06/2026",
+          "5%",
+          "Da acquisire"
+        ],
+        [
+          "Decreto 05",
+          "Decreto",
+          "Personale e organizzazione",
+          "10/06/2026",
+          "5%",
+          "Acquisito"
+        ],
+        [
+          "Determinazione 15",
+          "Determinazione",
+          "Lavori pubblici",
+          "10/06/2026",
+          "5%",
+          "Acquisito"
+        ],
+        [
+          "Liquidazione 10",
+          "Atto di liquidazione",
+          "Urbanistica ed edilizia privata",
+          "11/06/2026",
+          "5%",
+          "Acquisito"
+        ],
+        [
+          "Ordinanza 07",
+          "Ordinanza",
+          "Personale e organizzazione",
+          "11/06/2026",
+          "5%",
+          "Da acquisire"
+        ],
+        [
+          "Determinazione 16",
+          "Atto PNRR",
+          "Lavori pubblici",
+          "12/06/2026",
+          "100%",
+          "Acquisito"
+        ],
+        [
+          "Liquidazione 11",
+          "Atto PNRR",
+          "Servizi sociali e scolastici",
+          "12/06/2026",
+          "100%",
+          "Acquisito"
+        ]
+      ],
+      "form": [
+        "Atto",
+        "Tipo",
+        "Ufficio",
+        "Data estrazione",
+        "Percentuale di estrazione",
+        "Esito acquisizione"
+      ]
+    },
+    {
+      "id": "verifiche-e-direttive",
+      "title": "Verifiche e direttive",
+      "description": "Annota la regola controllata, la criticità e il rimedio proposto.",
+      "metrics": [
+        {
+          "label": "Verifiche concluse",
+          "value": "5"
+        },
+        {
+          "label": "Rimedi da attuare",
+          "value": "3"
+        },
+        {
+          "label": "Direttive preparate",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Atto",
+        "Ambito verificato",
+        "Riferimento",
+        "Esito",
+        "Criticità",
+        "Rimedio",
+        "Scheda di controllo",
+        "Atto PNRR"
+      ],
+      "rows": [
+        [
+          "Determinazione 14",
+          "Regolarità contabile",
+          "Regolamento dei controlli interni; art. 147-bis TUEL",
+          "Conforme",
+          "Nessuna rilevata",
+          "Nessuno",
+          "—",
+          "Automatico"
+        ],
+        [
+          "Liquidazione 09",
+          "Documenti di spesa",
+          "Regolamento di contabilità",
+          "Conforme",
+          "Nessuna rilevata",
+          "Nessuno",
+          "—",
+          "Automatico"
+        ],
+        [
+          "Ordinanza 06",
+          "Motivazione",
+          "Art. 147-bis TUEL",
+          "Da integrare",
+          "Motivazione incompleta",
+          "Aggiungere le ragioni della decisione",
+          "—",
+          "Automatico"
+        ],
+        [
+          "Contratto 11",
+          "Coerenza con la programmazione",
+          "DUP/PEG",
+          "Da verificare",
+          "Riferimento non trovato",
+          "Collegare l'atto al piano approvato",
+          "—",
+          "Automatico"
+        ],
+        [
+          "Decreto 05",
+          "Regolarità amministrativa",
+          "Regolamento dei controlli interni; D.Lgs. 33/2013",
+          "Conforme",
+          "Nessuna rilevata",
+          "Nessuno",
+          "—",
+          "Automatico"
+        ],
+        [
+          "Determinazione 15",
+          "Coerenza con la programmazione",
+          "PIAO - rischi corruttivi",
+          "Da integrare",
+          "Richiamo al piano incompleto",
+          "Completare il riferimento nel testo",
+          "—",
+          "Automatico"
+        ],
+        [
+          "Liquidazione 10",
+          "Regolarità contabile",
+          "Regolamento di contabilità",
+          "In verifica",
+          "Da verificare",
+          "Da definire",
+          "—",
+          "Automatico"
+        ],
+        [
+          "Ordinanza 07",
+          "Forma e motivazione",
+          "D.Lgs. 36/2023 (contratti); Disciplina PNRR",
+          "Direttiva pronta",
+          "Rimedio da attuare",
+          "Rivedere il testo prima della chiusura",
+          "—",
+          "Automatico"
+        ]
+      ],
+      "form": [
+        "Atto",
+        "Ambito verificato",
+        "Riferimento",
+        "Esito",
+        "Criticità",
+        "Rimedio"
+      ],
+      "behavior": {
+        "v": 1,
+        "fields": [
+          {
+            "column": 7,
+            "options": [
+              "Automatico",
+              "Sì",
+              "No"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chiarimenti-rimedi",
+      "title": "Chiarimenti e rimedi",
+      "description": "Registra le richieste di chiarimenti, i termini di risposta e i rimedi adottati.",
+      "metrics": [
+        {
+          "label": "Richieste registrate",
+          "value": "8"
+        },
+        {
+          "label": "In attesa o aperte",
+          "value": "4"
+        },
+        {
+          "label": "Scadute",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Atto",
+        "Settore",
+        "Richiesta di chiarimenti",
+        "Data invio",
+        "Termine di risposta",
+        "Riscontro ricevuto",
+        "Rimedio adottato",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Determinazione 14",
+          "Servizi sociali e scolastici",
+          "Precisare i criteri utilizzati per la valutazione.",
+          "01/06/2026",
+          "16/06/2026",
+          "In attesa",
+          "Nessuno",
+          "Scaduta"
+        ],
+        [
+          "Ordinanza 06",
+          "Urbanistica ed edilizia privata",
+          "Integrare le motivazioni della decisione.",
+          "08/06/2026",
+          "23/06/2026",
+          "Ricevuto il 18/06/2026",
+          "Integrazione",
+          "Chiusa"
+        ],
+        [
+          "Contratto 11",
+          "Servizi sociali e scolastici",
+          "Indicare il riferimento alla programmazione approvata.",
+          "12/06/2026",
+          "27/06/2026",
+          "In attesa",
+          "Nessuno",
+          "In attesa"
+        ],
+        [
+          "Determinazione 15",
+          "Lavori pubblici",
+          "Completare il richiamo al piano dei rischi corruttivi.",
+          "02/06/2026",
+          "17/06/2026",
+          "Nessun riscontro",
+          "Rettifica",
+          "Scaduta"
+        ],
+        [
+          "Liquidazione 10",
+          "Urbanistica ed edilizia privata",
+          "Chiarire la documentazione a supporto della liquidazione.",
+          "15/06/2026",
+          "30/06/2026",
+          "In attesa",
+          "Nessuno",
+          "Aperta"
+        ],
+        [
+          "Ordinanza 07",
+          "Personale e organizzazione",
+          "Specificare le misure correttive per gli atti futuri.",
+          "03/06/2026",
+          "18/06/2026",
+          "Ricevuto il 16/06/2026",
+          "Direttiva per atti futuri",
+          "Chiusa"
+        ],
+        [
+          "Decreto 05",
+          "Personale e organizzazione",
+          "Confermare la completezza degli allegati richiamati.",
+          "17/06/2026",
+          "02/07/2026",
+          "In attesa",
+          "Nessuno",
+          "In attesa"
+        ],
+        [
+          "Liquidazione 09",
+          "Lavori pubblici",
+          "Precisare la corrispondenza tra spesa e documenti acquisiti.",
+          "18/06/2026",
+          "03/07/2026",
+          "In attesa",
+          "Nessuno",
+          "Aperta"
+        ]
+      ],
+      "form": [
+        "Atto",
+        "Settore",
+        "Richiesta di chiarimenti",
+        "Data invio",
+        "Termine di risposta",
+        "Riscontro ricevuto",
+        "Rimedio adottato",
+        "Stato"
+      ],
+      "behavior": {
+        "v": 1,
+        "rowRules": [
+          {
+            "column": 7,
+            "when": "equals",
+            "value": "Scaduta",
+            "tone": "red",
+            "label": "Scaduta"
+          }
+        ],
+        "fields": [
+          {
+            "column": 6,
+            "options": [
+              "Nessuno",
+              "Rettifica",
+              "Integrazione",
+              "Annullamento in autotutela",
+              "Direttiva per atti futuri"
+            ]
+          },
+          {
+            "column": 7,
+            "options": [
+              "Aperta",
+              "In attesa",
+              "Scaduta",
+              "Chiusa"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "verbali",
+      "title": "Verbali",
+      "description": "Segui la preparazione del verbale e le azioni concordate.",
+      "metrics": [
+        {
+          "label": "Verbali da preparare",
+          "value": "2"
+        },
+        {
+          "label": "In revisione",
+          "value": "3"
+        },
+        {
+          "label": "Chiusi",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Verbale",
+        "Periodo",
+        "Ufficio",
+        "Data",
+        "Stato",
+        "Azioni da seguire"
+      ],
+      "rows": [
+        [
+          "Verbale 01",
+          "Giugno 2026",
+          "Servizi sociali e scolastici",
+          "12/06/2026",
+          "In revisione",
+          "Confermare esito"
+        ],
+        [
+          "Verbale 02",
+          "Giugno 2026",
+          "Lavori pubblici",
+          "13/06/2026",
+          "Da preparare",
+          "Raccogliere rilievi"
+        ],
+        [
+          "Verbale 03",
+          "Giugno 2026",
+          "Urbanistica ed edilizia privata",
+          "14/06/2026",
+          "In revisione",
+          "Inserire rimedio"
+        ],
+        [
+          "Verbale 04",
+          "Giugno 2026",
+          "Personale e organizzazione",
+          "15/06/2026",
+          "Chiuso",
+          "Nessuna"
+        ],
+        [
+          "Verbale 05",
+          "Maggio 2026",
+          "Servizi sociali e scolastici",
+          "29/05/2026",
+          "Chiuso",
+          "Nessuna"
+        ],
+        [
+          "Verbale 06",
+          "Maggio 2026",
+          "Lavori pubblici",
+          "28/05/2026",
+          "Da preparare",
+          "Riepilogare le criticità"
+        ],
+        [
+          "Verbale 07",
+          "Maggio 2026",
+          "Urbanistica ed edilizia privata",
+          "27/05/2026",
+          "In revisione",
+          "Verificare le direttive"
+        ],
+        [
+          "Verbale 08",
+          "Maggio 2026",
+          "Personale e organizzazione",
+          "26/05/2026",
+          "Chiuso",
+          "Nessuna"
+        ]
+      ],
+      "form": [
+        "Verbale",
+        "Periodo",
+        "Ufficio",
+        "Data",
+        "Stato",
+        "Azioni da seguire"
+      ]
+    }
+  ],
+  "layout": "cruscotto",
+  "theme": {
+    "palette": "bordeaux-oro",
+    "fonts": "classico"
+  },
+  "custom": [
+    {
+      "name": "CalcoloCampione",
+      "title": "Calcolo del campione",
+      "description": "Calcolo per tipologia, estrazione deterministica e verbale con fotografia della fonte.",
+      "role": "section",
+      "pageId": "campione-atti",
+      "position": "top"
+    },
+    {
+      "name": "DettaglioSchedaControllo",
+      "title": "Dettaglio e scheda di controllo",
+      "description": "Checklist collegata alla riga, riconoscimento PNRR e aggiornamento dell’esito in memoria.",
+      "role": "detail",
+      "pageId": "verifiche-e-direttive"
+    },
+    {
+      "name": "PianoControlli",
+      "title": "Piano dei controlli",
+      "description": "Sessioni modificabili, indicatori dinamici e analisi delle criticità per settore e tipo.",
+      "role": "section",
+      "pageId": "quadro-controlli",
+      "position": "top"
+    },
+    {
+      "name": "TrasmissioneEsiti",
+      "title": "Trasmissione esiti",
+      "description": "Trasmissioni dimostrative e schema riepilogativo dei controlli per periodo.",
+      "role": "section",
+      "pageId": "verbali",
+      "position": "bottom"
+    }
+  ]
+}
